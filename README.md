@@ -62,13 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 27/11/2026</sub></p>
+<p align="center"><sub>Última atualização: 28/11/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Você demonstra um perfil desenvolvedor bastante versátil, com mais de 74 mil linhas de código analisadas, destacando-se na proficiência de Python, C++ e C, que somam as maiores contribuições em linhas. Seus tópicos recorrentes revelam um foco em desenvolvimento web com React, JavaScript e Ruby on Rails, além de experiência com PostgreSQL e um interesse notável em desenvolvimento assistido por IA e sistemas de baixo nível com C++. Projetos como "Autotuning-PostgreSQL-Pipeline" e "Orion-Index" evidenciam engajamento em soluções específicas e atividades contínuas, dado o alto número de commits no último. A trajetória de criação de repositórios mostra um aumento de 5 em 2022 para 7 em 2023, com uma notável concentração de 13 repositórios listados para 2026. Essa combinação de linguagens robustas e áreas de atuação diversificadas sugere uma capacidade de transitar por diferentes domínios de desenvolvimento.
+Você demonstra um perfil técnico bastante versátil, com mais de 74 mil linhas de código analisadas, evidenciando proficiência em Python, C++ e C, além de forte presença em JavaScript e Ruby. Suas áreas de foco são amplas, com tópicos recorrentes em Python, React, PostgreSQL e desenvolvimento assistido por IA, sinalizando atuação tanto no desenvolvimento web (front-end e back-end) quanto em automação de bancos de dados. A alta atividade em repositórios como 'Orion-Index' e 'Processo-Seletivo-Crescer-CWI', com centenas de commits, reforça seu engajamento em projetos centrais e desafios seletivos. Observando a trajetória, houve uma atividade notável na criação de repositórios em 2022 e 2023, com um pico significativo de 13 projetos associados a 2026. Isso ilustra uma evolução contínua na exploração de tecnologias, abrangendo desde linguagens de sistemas até frameworks modernos e conceitos emergentes.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -89,13 +89,13 @@ Você demonstra um perfil desenvolvedor bastante versátil, com mais de 74 mil l
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 27/11/2026</sub></p>
+<p align="center"><sub>Última atualização: 28/11/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-Python se destaca na criação de novos repositórios, com 1.553.381 nos últimos 30 dias, refletindo a crescente adoção em projetos de IA, Machine Learning e Ciência de Dados, que dominam os tópicos de finalidade. JavaScript e TypeScript, com 1.079.800 e 882.734 novos repositórios respectivamente, mantêm sua relevância no desenvolvimento, impulsionados pela extensa base de 49.375.687 repositórios JavaScript totais e o notável crescimento relativo de TypeScript em 4.36%. Embora linguagens como Java e C++ persistam com um número substancial de repositórios totais, o crescimento relativo aponta para Rust, que teve 6.25% de sua base total criada recentemente, evidenciando a busca por segurança e performance. Kotlin e Dart também apresentam taxas de crescimento acima de 2.7%, indicando dinamismo em suas esferas de atuação. Este cenário sugere um mercado que continua a inovar em IA e web, ao mesmo tempo que adota tecnologias emergentes para requisitos de alta performance.
+Os dados da API do GitHub de 28 de novembro de 2026 demonstram que Python domina a criação de novos repositórios, com mais de 1,5 milhão nos últimos 30 dias, refletindo o impulso global em Inteligência Artificial, Machine Learning e Ciência de Dados, que são os tópicos mais frequentes. JavaScript, apesar de um menor volume de novos projetos, mantém sua vasta presença com quase 50 milhões de repositórios totais, confirmando sua fundação no desenvolvimento web. TypeScript exibe um crescimento relativo robusto de 4.34% e mais de 879 mil novos repositórios, firmando-se como uma opção madura para aplicações escaláveis e o desenvolvimento de APIs. Outras linguagens como Java e C++ seguem relevantes em novos projetos, enquanto Rust se destaca no crescimento relativo, com 6.27%, indicando uma adoção crescente para sistemas de alta performance. A prevalência de tópicos como APIs e Automação entre as finalidades dos repositórios reforça a demanda contínua por integração e eficiência no desenvolvimento de software.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
