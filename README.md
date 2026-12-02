@@ -62,15 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 30/11/2026</sub></p>
+<p align="center"><sub>Última atualização: 02/12/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Você demonstra uma proficiência notável em múltiplas linguagens, totalizando 74671 linhas de código analisadas, com Python liderando com 17041 linhas, e forte atuação em C++ (13052) e C (12603), o que revela uma base técnica robusta. Os tópicos recorrentes e os repositórios com mais commits, como 'Orion-Index' (399 commits) e 'Ciplus-Front-End', apontam seu foco em desenvolvimento front-end (React, JavaScript), back-end, PostgreSQL e exploração de desenvolvimento assistido por IA. Projetos de grande porte como 'Autotuning-PostgreSQL-Pipeline' (10756 linhas) e trabalhos de processo seletivo, como o 'Processo-Seletivo-Crescer-CWI' (229 commits), evidenciam sua capacidade de engajamento em tarefas complexas e de alto volume. A trajetória de criação de repositórios indica uma produção consistente, com 7 projetos em 2023, e um volume notável de 13 repositórios criados em 2026, conforme os dados fornecidos.
-
-<sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
+_falha ao gerar analise nesta execucao_
 <!-- ANALISE_MEU_REPO:END -->
 
 ---
@@ -89,13 +87,13 @@ Você demonstra uma proficiência notável em múltiplas linguagens, totalizando
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 30/11/2026</sub></p>
+<p align="center"><sub>Última atualização: 02/12/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-A prevalência de Python em novos repositórios, com 1.572.974 criados nos últimos 30 dias, alinha-se diretamente ao expressivo volume de projetos de IA / Machine Learning (276.827) e Ciência de Dados (89.586) reportados, solidificando sua posição central nessas áreas. JavaScript, embora mantenha a maior base de repositórios totais (49.480.468), vê TypeScript despontar com 895.520 novos repositórios e um crescimento relativo notável de 4.40%, indicando sua crescente adoção para desenvolvimentos modernos, incluindo APIs. Enquanto Java segue com uma base robusta de 22.189.515 repositórios, sua taxa de criação de novos projetos (272.918) é superada pelas linguagens mais dinâmicas no cenário atual. O crescimento relativo de Rust em 6.39% e Kotlin em 4.40% sugere uma adoção crescente em nichos que valorizam performance e modernidade, complementando a dominância contínua de Python e a ascensão de TypeScript no mercado de desenvolvimento.
+Python domina a criação recente de repositórios, com mais de 1.5 milhão nos últimos 30 dias, impulsionado pela expressiva demanda em IA/Machine Learning e Ciência de Dados, que juntos ultrapassam 367 mil projetos. JavaScript, embora apresente a maior base de repositórios públicos totais com quase 50 milhões, continua forte na criação e é essencial para o desenvolvimento de APIs, um tópico com mais de 155 mil projetos. TypeScript, com quase 900 mil novos repositórios e um crescimento relativo de 4.37%, consolida sua posição em projetos modernos. Por outro lado, o crescimento relativo mais acentuado de Rust, em 6.35%, aponta para uma crescente adoção em nichos que buscam alta performance. A permanência de Java, com mais de 268 mil novos repositórios e 22 milhões no total, reflete sua robustez em sistemas corporativos tradicionais e desenvolvimento de grande escala.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
