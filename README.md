@@ -62,13 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 05/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 06/12/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Com mais de setenta e quatro mil linhas de codigo distribuidas principalmente em Python, C mais mais, C, JavaScript e Ruby, voce demonstra uma base solida em linguagens fundamentais para sistemas e web. Seus repositorios de maior destaque em volume de codigo envolvem otimizacao para PostgreSQL e trabalhos academicos ou tecnicos variados, enquanto o projeto Orion Index lidera isoladamente na frequencia de commits. A combinacao de topicos como Python, React, PostgreSQL e Ruby on Rails indica uma atuacao versatil que transita entre o desenvolvimento backend, frontend e banco de dados, alem de ja explorar recursos de IA. Olhando para a sua linha do tempo de criacao de repositorios, nota-se uma consistencia de producao entre 2022 e 2024, seguida por um salto expressivo de atividade em 2025 e 2026, o que evidencia uma aceleracao consideravel no ritmo dos seus projetos recentes.
+Com mais
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -89,13 +89,13 @@ Com mais de setenta e quatro mil linhas de codigo distribuidas principalmente em
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 05/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 06/12/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-Python lidera a criação de novos repositórios com mais de um milhão e seiscentos mil registros nos últimos trinta dias, impulsionada fortemente por sua forte presença nas áreas de inteligência artificial, machine learning e ciência de dados. JavaScript mantém a maior base histórica absoluta com quase cinquenta milhões de repositórios públicos totais, embora o TypeScript venha ganhando enorme tração recente ao somar mais de novecebtos mil novos projetos e figurar entre os maiores crescimentos relativos mensais. Rust lidera esse índice de crescimento proporcional com cerca de seis vírgula sessenta e seis por cento, refletindo a busca da indústria por linguagens focadas em performance e segurança de memória. No recorte por finalidade, temas voltados a inteligência artificial, desenvolvimento de apis e automação concentram o maior volume de iniciativas na plataforma. Linguagens tradicionais como Java e C mais mais continuam relevantes com centenas de milhares de adições mensais e dezenas de milhões de repositórios acumulados historicamente.
+Os dados recentes do GitHub refletem a forte demanda atual por desenvolvimento voltado a inteligência artificial e automação, com mais de duzentos e oitenta mil repositórios focados em IA e mais de cento e vinte mil em automação. O Python lidera com folga a criação de novos projetos nos últimos trinta dias, somando mais de um milhão e seiscentos mil repositórios, impulsionado justamente por seu papel central em ciência de dados e aprendizado de máquina. No acumulado histórico de repositórios públicos, o JavaScript se mantém na liderança geral com quase cinquenta milhões de registros, seguido de perto pelo Python, mostrando a dominância contínua dessas duas tecnologias no ecossistema de software. No entanto, quando olhamos para a taxa de crescimento relativo que divide os novos repositórios pelos totais existentes, o Rust aparece no topo com mais de seis por cento, acompanhado por TypeScript e Kotlin, o que demonstra o avanço acelerado de linguagens modernas focadas em segurança de tipos e ecossistemas multiplataforma.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
