@@ -68,7 +68,7 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Voce demonstra uma base tecnica solida e diversificada em linguagens de programacao, com forte predominancia em Python, C++ e C, somando quase quarenta e sete mil linhas apenas nessas tres tecnologias. Seus projetos de maior volume de codigo envolvem tunagem automatizada para PostgreSQL e trabalhos academicos e praticos de programacao e sistemas basicos, enquanto sua const
+Voce trans
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -95,7 +95,7 @@ Voce demonstra uma base tecnica solida e diversificada em linguagens de programa
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-A liderança expressiva do Python em novos repositorios e o forte volume de projetos em JavaScript
+Python e JavaScript lideram tanto na criação recente de repositórios quanto no volume histórico total, impulsionados pela versatilidade no desenvolvimento web e de sistemas gerais. O forte volume de Python nos últimos trinta dias reflete diretamente o impacto da inteligência artificial e da ciência de dados, que aparecem no topo dos tópicos de finalidade mais buscados. TypeScript mantém uma base sólida e constante expansão devido à preferência por tipagem estática em aplicações modernas, enquanto linguagens como Rust e Kotlin lideram o crescimento relativo percentual por atraírem novos projetos focados em performance, segurança e modernização mobile. Java e C++ seguem relevantes pela massa acumulada de código legado e sistemas corporativos de grande porte, mesmo com o avanço acelerado de ecossistemas mais recentes.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
