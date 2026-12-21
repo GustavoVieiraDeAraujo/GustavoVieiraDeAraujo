@@ -62,13 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 20/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 21/12/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas em dezenas de repositorios publicos, com forte predominancia em Python, C++ e C. O seu projeto de maior volume e o Autotuning PostgreSQL Pipeline, indicando afinidade com bancos de dados e otimizacao, enquanto o repositorio Orion Index lidera em frequencia de commits. Seus topicos mais recorrentes mostram versatilidade ao transitar entre desenvolvimento web com React e JavaScript, backend com Ruby on Rails e experimentacao com assistencia por inteligencia artificial. A analise temporal revela uma trajetoria constante desde 2022, com um salto expressivo na criacao de projetos em 2026 que demonstra uma aceleracao marcante no seu ritmo recente de producao.
+Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas em linguagens como Python, C++, C, JavaScript, Ruby e TypeScript, demonstrando grande versatilidade tecnica entre desenvolvimento backend, sistemas e web. Seus repositorios de maior destaque mostram forte enfase em areas como banco de dados com PostgreSQL, desenvolvimento de jogos, compiladores ou software basico e
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -89,13 +89,13 @@ Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas em 
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 20/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 21/12/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-Os dados recentes do GitHub mostram que Python lidera a criação de novos repositórios nos últimos trinta dias com quase um milhão e oitocentos mil registros, seguido por JavaScript e TypeScript, impulsionados pela alta demanda em projetos de inteligência artificial e ciência de dados que aparecem fortemente entre os tópicos principais. No acumulado histórico de repositórios públicos totais, JavaScript mantém a liderança com mais de cinquenta milhões de projetos, acompanhado de perto por Python e Java, refletindo a consolidação dessas tecnologias na infraestrutura de software existente. O crescimento relativo mensal destaca o Rust na frente, com mais de sete por cento de expansão proporcional sobre sua base total, enquanto Kotlin, Python, TypeScript e Swift também apresentam forte aceleração recente. Essa dinâmica evidencia que, embora as linguagens tradicionais continuem sustentando a maior parte do ecossistema acumulado, as tecnologias modernas focadas em performance, segurança e automação estão capturando o interesse proporcional mais rápido dos desenvolvedores.
+A forte lideranca do Python e do JavaScript nos novos repositorios e no total geral reflete a versatilidade dessas linguagens no desenvolvimento web e de sistemas em geral. O expressivo volume de projetos voltados para inteligencia artificial e machine learning, somado ao foco em automacao e APIs, explica o protagonismo de ferramentas
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
