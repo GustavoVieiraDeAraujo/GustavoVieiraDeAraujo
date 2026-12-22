@@ -62,13 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 21/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 22/12/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas em linguagens como Python, C++, C, JavaScript, Ruby e TypeScript, demonstrando grande versatilidade tecnica entre desenvolvimento backend, sistemas e web. Seus repositorios de maior destaque mostram forte enfase em areas como banco de dados com PostgreSQL, desenvolvimento de jogos, compiladores ou software basico e
+Voce demonstra uma base tecnica solida e diversificada em linguagens de programacao, liderada pelo uso expressivo de Python, C++ e C, somando quase o metade do seu volume total de codigo analisado em cerca de oitenta mil linhas. Seus projetos de maior porte incluem o autotuning para PostgreSQL e trabalhos academicos e praticos robustos, enquanto sua constancia de commits se destaca em repositorios como o Orion Index. O foco tecnologico transparece claramente na presenca recorrente de Python, React, JavaScript, PostgreSQL e C++, indicando atuacao tanto em desenvolvimento web quanto em engenharia de dados e sistemas. A analise dos topicos ainda revela um interesse recente e ativo em desenvolvimento assistido por inteligencia artificial e ecossistemas Ruby com Rails. Sua trajetoria de criacao de repositorios mostra uma atividade constante ao longo dos anos, com um salto expressivo na producao recente que culmina em quinze projetos abertos.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -89,13 +89,13 @@ Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas em 
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 21/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 22/12/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-A forte lideranca do Python e do JavaScript nos novos repositorios e no total geral reflete a versatilidade dessas linguagens no desenvolvimento web e de sistemas em geral. O expressivo volume de projetos voltados para inteligencia artificial e machine learning, somado ao foco em automacao e APIs, explica o protagonismo de ferramentas
+O ecossistema do GitHub reflete uma forte polarização entre o domínio histórico de linguagens consolidadas e a expansão acelerada de tecnologias modernas voltadas para IA e automação. No volume absoluto de novos projetos nos últimos trinta dias, o Python lidera com mais de 1,8 milhão de repositórios criados, seguido por JavaScript e TypeScript, impulsionados pela alta demanda por desenvolvimento de APIs e aplicações web dinâmicas. Em termos de volume histórico acumulado, o JavaScript mantém a primeira posição global com mais de 50 milhões de repositórios públicos, enquanto o Python ocupa o segundo lugar com cerca de 38 milhões. Essa dinâmica de criação encontra eco nos tópicos mais populares da plataforma, onde Inteligência Artificial e Machine Learning lideram com mais de 290 mil registros, superando categorias tradicionais como APIs e automação. Paralelamente, a análise de crescimento relativo revela que linguagens de tipagem estática e foco em performance e segurança, como Rust e Kotlin, apresentam as maiores taxas proporcionais de novos projetos em relação à sua base instalada total, indicando uma migração gradual de equipes técnicas em busca de maior eficiência operacional.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
