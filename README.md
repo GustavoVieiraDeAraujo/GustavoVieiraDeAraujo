@@ -62,13 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 28/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 29/12/2026</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas principalmente em Python, C++ e C, com forte enfase em projetos de banco de dados e sistemas como o Autotuning PostgreSQL Pipeline e trabalhos de software basico. Sua atuacao abrange tanto o desenvolvimento backend e web utilizando JavaScript, Ruby e TypeScript quanto a exploracao de ferramentas modernas de desenvolvimento assistido por ia e React. O repositorio Orion Index destaca sua constancia com o maior volume de commits, mostrando que voce mantem projetos de longo prazo ao lado de participacoes em processos seletivos. Observando sua linha do tempo, sua producao cresceu de forma expressiva ao longo dos anos, saltando de cinco repositorios em 2022 para um pico de quinze projetos iniciados no ano de 2026.
+Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas principalmente entre Python, C++, C, JavaScript e Ruby, revelando grande versatilidade tecnica. Seus principais repositorios indicam forte atuacao em areas complexas como otimizacao de banco de dados no PostgreSQL, compilacao ou sistemas basicos, e desenvolvimento de jogos. A frequencia de commits destaca projetos como o Orion Index e processos seletivos, enquanto seus topicos mais recorrentes mostram familiaridade com ecossistemas web modernos usando React e
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MEU_REPO:END -->
@@ -89,15 +89,13 @@ Voce possui uma base solida de quase oitenta mil linhas de codigo espalhadas pri
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 28/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 29/12/2026</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-Python lidera com folga a criacao de novos repositorios nos ultimos trinta dias ao somar quase
-
-<sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
+_falha ao gerar analise nesta execucao_
 <!-- ANALISE_MUNDO:END -->
 
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_divider.svg" alt="" width="100%"/>
