@@ -62,15 +62,13 @@ Sou apaixonado por tecnologia, principalmente quando ela sai do código e vira i
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/profile_row1.svg" alt="repositorios mais extensos, linguagens por linhas de codigo, repositorios por ano, repositorios por numero de commits" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 31/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 01/01/2027</sub></p>
 <!-- STATS_MEU_REPO_CARTAO:END -->
 
 <!-- ANALISE_MEU_REPO:START -->
 **🧠 Análise por IA**
 
-Voce demonstra uma base tecnica solida e diversificada, acumulando quase oitenta mil linhas de codigo distribuidas principalmente entre Python, C++, C, JavaScript, Ruby e TypeScript. Seus principais repositorios revelam forte atuacao em areas que vao desde otimizacao de banco de dados e sistemas ate desenvolvimento de jogos e aplicacoes web com React e Ruby on Rails, alem de explorar o desenvolvimento assistido por inteligencia artificial. O repositorio Orion-Index lidera seu historico em volume de commits, indicando constancia em projetos de longa duracao, enquanto o projeto de autotuning para PostgreSQL destaca sua capacidade em tarefas complexas de backend. Observando sua trajetoria temporal, sua producao passou por um crescimento consistente desde dois mil e vinte e dois, culminando em quinze repositorios criados no ano de dois mil e vinte e seis.
-
-<sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
+_falha ao gerar analise nesta execucao_
 <!-- ANALISE_MEU_REPO:END -->
 
 ---
@@ -89,13 +87,13 @@ Voce demonstra uma base tecnica solida e diversificada, acumulando quase oitenta
 <img src="https://raw.githubusercontent.com/GustavoVieiraDeAraujo/Orion-Index/main/docs/orion-index.svg" alt="Orion Index: linguagens mais usadas no mundo segundo o GitHub (repositorios novos, totais, por finalidade e crescimento relativo)" width="100%" />
 </p>
 
-<p align="center"><sub>Última atualização: 31/12/2026</sub></p>
+<p align="center"><sub>Última atualização: 01/01/2027</sub></p>
 <!-- STATS_MUNDO_CARTAO:END -->
 
 <!-- ANALISE_MUNDO:START -->
 **🧠 Análise por IA**
 
-Os dados recentes do GitHub mostram que Python lidera a criação de novos repositórios com cerca de 1,7 milhão de registros nos últimos trinta dias, enquanto JavaScript mantém a maior base histórica com mais de cinquenta milhões de projetos públicos totais. Essa forte atividade em Python e nas linguagens adjacentes é impulsionada diretamente pelo boom da inteligência artificial e de machine learning, que aparece no topo dos tópicos de finalidade com quase trezentos mil repositórios criados. No ritmo de crescimento relativo, que mede a proporção entre novos projetos e o total existente, o Rust destaca-se em primeiro lugar com impressionantes oito vírgula cinco por cento, seguido de perto pelo Kotlin com cinco por cento. Esse dinamismo em Rust reflete a busca da indústria por alta performance e segurança em novas aplicações, enquanto o ecossistema de APIs e automação continua a movimentar centenas de milhares de repositórios diários.
+Python e JavaScript lideram de forma expressiva o volume de novos repositorios criados nos ultimos trinta dias com mais de um milhao e meio e quase um milhoes e duzentos mil registros respectivamente impulsionados por sua versatilidade em desenvolvimento web e processamento de dados. No acumulado historico o JavaScript mantem a primeira posicao geral com mais de cinquenta milhoes de projetos publicos seguido de perto pelo Python indicando um dominio consolidado na criacao de aplicacoes de mercado. O forte interesse atual em tecnologia reflete-se tambem nos topicos de finalidade onde a inteligencia artificial lidera com quase trezentos mil repositorios enquanto automacao e APIs movimentam centenas de milhares de iniciativas voltadas a eficiencia de sistemas. Por fim o crescimento relativo mensurado pela razao entre novos projetos e o total acumulado destaca o Rust na lideranca com mais de oito porcento de expansao proporcional seguido por Kotlin e Python demonstrando que linguagens focadas em seguranca de memoria e produtividade movel estao ganhando espaco acelerado na industria de software.
 
 <sub>Gerado automaticamente pela [API do Gemini](https://ai.google.dev/) (Google), com base nos dados acima.</sub>
 <!-- ANALISE_MUNDO:END -->
